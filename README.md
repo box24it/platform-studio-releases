@@ -1,5 +1,7 @@
 # Platform Studio Desktop
 
+**[Версии и план развития до 1.0 (PDF)](docs/platform-studio-versions.pdf)** · Сравнение Desktop и Server, история функций и ссылки на открытые сборки.
+
 **[Скачать Desktop 0.7.1 для Mac с Apple Silicon · ZIP, 117,5 МиБ](https://github.com/box24it/platform-studio-releases/releases/download/platform-studio-v0.7.1/Platform-Studio-0.7.1-macOS-arm64.zip)** · [Файлы и описание версии](https://github.com/box24it/platform-studio-releases/releases/tag/platform-studio-v0.7.1) · [Все выпуски](https://github.com/box24it/platform-studio-releases/releases)
 
 Распакуйте ZIP и перенесите папку **Platform Studio 0.7.1** целиком в «Программы». Откройте **Platform Studio 0.7.1.app**. Для работы в браузере на этом же Mac завершите приложение и откройте **Открыть веб-панель.command** рядом с ним. Этот комплект предназначен для процессоров Apple серии M.
